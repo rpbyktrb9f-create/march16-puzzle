@@ -1,0 +1,92 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sunday Puzzle</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f4f4f4;
+    padding:40px;
+}
+
+img{
+    max-width:500px;
+    border-radius:10px;
+}
+
+button{
+    padding:12px 20px;
+    font-size:16px;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+#question{
+    display:none;
+    margin-top:30px;
+}
+
+#result{
+    display:none;
+    margin-top:40px;
+}
+
+input{
+    padding:10px;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Sunday Puzzle 🧩</h1>
+
+<p>Solve the crossword first.</p>
+
+<img src="crossword.png" alt="Crossword Puzzle">
+
+<br>
+<button onclick="showQuestion()">I completed the crossword</button>
+
+<div id="question">
+<h2>Final Question</h2>
+<p>Which hot place did Finland train you for? 🔥</p>
+
+<input id="answer" placeholder="your answer">
+<br><br>
+<button onclick="checkAnswer()">Submit</button>
+</div>
+
+<div id="result">
+<h2>Correct! 🎉</h2>
+<p>Your destination:</p>
+
+<h1>Pigs & Pillows</h1>
+
+<img src="destination.jpg" alt="Pigs & Pillows">
+
+<p>Pack your towel. Sunday adventure awaits 🌿</p>
+</div>
+
+<script>
+function showQuestion(){
+    document.getElementById("question").style.display = "block";
+}
+
+function checkAnswer(){
+    let answer = document.getElementById("answer").value.toLowerCase();
+    if(answer === "sauna"){
+        document.getElementById("result").style.display = "block";
+    }else{
+        alert("Not quite! Try again 😏");
+    }
+}
+</script>
+
+</body>
+</html>
